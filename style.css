@@ -1,0 +1,32 @@
+/* .box {
+    width: 500px;
+    height: 600px;
+    border: 2px solid red;
+} */
+
+.box {
+    width: 600px;
+    height: 200px;
+    border: 2px solid black;
+    color: black;
+    display: flex;
+}
+
+
+.item {
+    width: 600px;
+    height: 700px;
+    border: 2px solid red;
+}
+
+.content {
+    width: 600px;
+    height: 700px;
+    border: 2px solid red;
+}
+
+#car {
+    width: 1010px;
+    height: 141px;
+    border: 2px solid red
+}
